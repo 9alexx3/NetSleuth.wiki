@@ -1,7 +1,3 @@
-# APÉNDICE
-
-En esta guía se documentará todos los pasos que realiza *NetSleuth*.
-
 # Control de ejecución
 
 El script cuenta con un control de ejecución que se activa cuando se presiona la combinación de teclas `Control + C`, para establecer forzosamente el cursor de la pantalla, como su color.
