@@ -9,6 +9,7 @@ El script detectará la conexión activa y le preguntará al usuario si desea ca
 
 En caso de que no hubiera ninguna conexión activa, se seleccionaría una de las existentes mediante un menú. 
 [[https://github.com/9alexx3/NetSleuth/blob/main/images/Create-Connection-NMCLI1.png|alt=Create-Connection-NMCLI1]]
+
 También se puede crear una nueva conexión; dependiendo si la conexión es estática (fija) o automática (dhcp), se realizarán más o menos preguntas.
 
 
