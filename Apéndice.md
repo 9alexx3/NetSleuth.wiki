@@ -29,15 +29,12 @@ NetSleuth cuenta con dos pequeños modificadores pasados a través de parámetro
 - Ayuda 
 A través de ***--help***, la cual proporciona una pequeña descripción de ayuda del script.
 ![Comando ayuda](/images/Command-Help.png)
+[[https://github.com/9alexx3/NetSleuth/blob/main/images/Command-Help.png|alt=Help]]
 
 - Ocultar IPv4 pública
 Con el parámetro ***-IP*** o **--no-ip**. Cuando se muestre las características de la interfaz, se visualizará un mensaje indicando que se ha saltado esta característica.
 
-![Ocultar IPv4 pública](/images/hide.png)
-
+[[https://github.com/9alexx3/NetSleuth/blob/main/images/hide.png|alt=hide IP]]
 
 
 Tras estas comprobaciones previas, se tendrá que presionar la tecla "Intro" para continuar con la ejecución del sistema. Este mensaje es gracias a la función *enter_to_next*.
-
-
-[Ir al seleccionador de interfaces.](/docs/Select-interface.MD)
