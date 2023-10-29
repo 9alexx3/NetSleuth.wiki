@@ -8,7 +8,7 @@ Nombre de la interfaz: \[nombre\] {// Banda de Wi-Fi} // Chipset: \[Chipset\]
 
 
 ![Mostrar y escoger una interfaz](/images/Choose-Interface.png)
-
+[[https://github.com/9alexx3/NetSleuth/blob/main/images/Choose-Interface.png|alt=octocat]]
 
 A continuación, se tendrá que poner el nombre exacto de la interfaz seleccionada en el prompt. La interfaz de loopback (lo), se descarta y no será válida.
 
